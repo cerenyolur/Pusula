@@ -1,0 +1,14 @@
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\bin\Debug\net8.0\LongestVowelSubsequenceAsJson.exe
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\bin\Debug\net8.0\LongestVowelSubsequenceAsJson.deps.json
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\bin\Debug\net8.0\LongestVowelSubsequenceAsJson.runtimeconfig.json
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\bin\Debug\net8.0\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\bin\Debug\net8.0\LongestVowelSubsequenceAsJson.pdb
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.AssemblyInfoInputs.cache
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.AssemblyInfo.cs
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.csproj.CoreCompileInputs.cache
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\refint\LongestVowelSubsequenceAsJson.dll
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.pdb
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\LongestVowelSubsequenceAsJson.genruntimeconfig.cache
+C:\Users\Ceren\Desktop\pusula\LongestVowelSubsequenceAsJson\LongestVowelSubsequenceAsJson\obj\Debug\net8.0\ref\LongestVowelSubsequenceAsJson.dll

@@ -1,0 +1,7 @@
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\obj\Debug\MaxIncreasingSubarrayApp.csproj.AssemblyReference.cache
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\obj\Debug\MaxIncreasingSubarrayApp.csproj.CoreCompileInputs.cache
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\bin\Debug\MaxIncreasingSubarrayApp.exe.config
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\bin\Debug\MaxIncreasingSubarrayApp.exe
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\bin\Debug\MaxIncreasingSubarrayApp.pdb
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\obj\Debug\MaxIncreasingSubarrayApp.exe
+C:\Users\Ceren\Desktop\pusula\MaxIncreasingSubarrayApp\MaxIncreasingSubarrayApp\obj\Debug\MaxIncreasingSubarrayApp.pdb
